@@ -46,7 +46,8 @@ of Projection Locking}
   \begin{abstract}
     The fermionic sub-programme of Cosmochrony locates the three-generation mass split in the
       \texorpdfstring{$J_3$}{J₃}-odd part
-    of \texorpdfstring{$E_\Pi^2$}{EΠ²} on a generation triplet \texorpdfstring{$\Cgen$}{C³_gen}, through
+    of the image of \texorpdfstring{$E_\Pi^2$}{EΠ²} under a reading map supplied as a hypothesis, on a generation
+    triplet \texorpdfstring{$\Cgen$}{C³_gen}, through
     \texorpdfstring{$\Phi(E_\Pi^2)=\mathrm{diag}(1,\tfrac12+u,\tfrac12-u)$}{Φ(EΠ²) = diag(1, ½+u, ½−u)},
       with even
     sector \texorpdfstring{$\mathrm{diag}(1,\tfrac12,\tfrac12)$}{diag(1, ½, ½)}, the algebraic value of
@@ -117,7 +118,8 @@ of Projection Locking}
     projection in the spinorial sector~\cite{Beau2026q14}.
     On the supplied rank-three admissible triplet $\Cgen=\mathrm{span}(e_0,e_+,e_-)$ with Cartan
     generator
-    $J_3=\mathrm{diag}(0,1,-1)$, the squared residue takes the normal form
+    $J_3=\mathrm{diag}(0,1,-1)$, the image of the squared residue under the reading map $\Phi$ of
+    Hypothesis~\ref{hyp:generation}, which no source supplies, is taken in the normal form
     \begin{equation}
       \label{eq:normalform}
       G=\Phi(E_\Pi^2)=\frac{C_2-J_3^2}{C_2}+u\,J_3+v\,R_{\mathrm{mix}},
@@ -318,6 +320,9 @@ of Projection Locking}
       $\mathrm{Lich}$ is the spin--gauge Lichnerowicz operator
       $-(\nabla^{S,A})^2+\tfrac{R}{4}+\tfrac12\gamma^\mu\gamma^\nu F^a_{\mu\nu}T^a$, and assumes that the principal
       symbol of $D_{\Pi,g,A}$ is the projected Clifford symbol.
+      There the operator is defined under [H-Spin] with a supplied gauge connection, whose reading as admissible fibre
+      transport inherits two unproved continuum hypotheses; every connection-dependent statement below that imports Q14
+      inherits them.
       The compression remainder $\EPi$ equals $\EPi^{\mathrm{Q14}}$ if and only if
       $\PiS D_{g,A}^2\PiS^{*}=\mathrm{Lich}$, an identity that no source states.
       Comparing principal symbols, that identity forces $\PiS\PiS^{*}=\mathrm{id}_{\mathcal S_\Pi}$: the symbol of
@@ -396,7 +401,8 @@ of Projection Locking}
     \begin{corollary}[The left-admissible residue is chiral block-diagonal]
       \label{cor:block-diagonal}
       Assume Hypothesis~\ref{hyp:chiral-splitting}, and a locking operator $P$.
-      On the left-admissible branch $\pi_{LL}=0$, the projective residue $\EPi$ is chiral block-diagonal,
+      On the branch $\pi_{LL}=0$, which lies in the left-admissible branch $P_R\EPi P_R=0$ of~\cite{Beau2026q14}
+      (Proposition~\ref{prop:chiralblocks}), the projective residue $\EPi$ is chiral block-diagonal,
       $E_{LR}=E_{RL}=0$, so $[\EPi,\gamma_5]=0$.
     \end{corollary}
 
@@ -466,8 +472,10 @@ of Projection Locking}
       The raw block reading $u\propto\pi_{RR}-\pi_{LL}$ of Corollary~\ref{cor:localise} is not used.
     \end{proof}
 
-    The left-admissibility branch $\pi_{LL}=0$~\cite{Beau2026q14} is the branch on which no purely left-handed
-    direction is eliminated.
+    The branch $\pi_{LL}=0$ is the branch on which no purely left-handed direction is eliminated.
+    It lies in the left-admissible branch $P_R\EPi P_R=0$ of~\cite{Beau2026q14}, an input branch there, and coincides
+    with it under Hypothesis~\ref{hyp:faithful} (Proposition~\ref{prop:chiralblocks}); the equivalence is a result of
+    this note, not of~\cite{Beau2026q14}.
     For a $J_\Pi$-commuting $P$ (with $J_\Pi P_L=P_RJ_\Pi$ on $\mathcal S_\Pi$) it forces $\EPi[P]=0$
     (Remark~\ref{rem:q14-left}), so a non-zero residue on that branch breaks $J_\Pi$-compatibility and is not covered by the $J_\Pi$-symmetric reading of the minimal
     block above; the relation of the left-admissible branch to A4 locking is not derived here.
@@ -487,7 +495,10 @@ of Projection Locking}
 
     Let $V=\mathrm{span}(v_+,v_-)$ denote the fundamental spinorial doublet, with Cartan generator
     $Hv_\pm=\pm v_\pm$.
-    The spinorial Born--Infeld lift of~\cite{Beau2026q14} is the antiunitary structure
+    This is the doublet soldered by [H-Spin], on which the lift below acts as on $\mathcal S_\Pi$
+    (Hypothesis~\ref{hyp:generation}(i)); it is not an abstract model doublet.
+    Under [H-Spin] and the supplied Born--Infeld datum, the spinorial Born--Infeld lift of~\cite{Beau2026q14} is the
+    antiunitary structure
     \begin{equation}
       \label{eq:jpidef}
       J_\Pi=\epsilon\circ\mathrm{conj},\qquad \epsilon=\sigma_z\sigma_x=i\sigma_y,
@@ -511,13 +522,16 @@ of Projection Locking}
     \end{equation}
     so the Born--Infeld spinorial conjugation exchanges the two outer generation weights.
 
-    In what follows $V$ is the fundamental spinorial doublet of the model and $\mathcal H=\mathrm{Sym}^2(V)$ with
+    In the model of this note $V$ is this soldered doublet and $\mathcal H=\mathrm{Sym}^2(V)$ with
     $J=J_\Pi^{(2)}$ is the generation space of Hypothesis~\ref{hyp:generation}.
-    Q14 keeps the generation carrier $V_{\mathrm{gen}}$ distinct from the soldered doublet $V$, for which
-      $\mathrm{Sym}^2(V)$
-    is the Lorentz sector, with a different internal parity~\cite{Beau2026q14}; taking $\mathcal H=\mathrm{Sym}^2(V)$
-      is a
-    model choice of this note, not a result of Q14.
+    This model is outside the contract of~\cite{Beau2026q14}: there the generation carrier $V_{\mathrm{gen}}$ must be
+    distinct from the soldered doublet $V$, for which $\mathrm{Sym}^2(V)$ is the Lorentz sector, with a different
+    internal parity~\cite{Beau2026q14}.
+    No substitute carrier is chosen here.
+    The statements of this note use only the abstract data of Hypothesis~\ref{hyp:generation}(ii), a Hilbert space
+    with an antiunitary $J$ acting as in~\eqref{eq:jpisym}; the model is one realisation of those data, and the
+    statements that cite it (the induced action~\eqref{eq:jpisym} of $J_\Pi$, and the lifts to $\mathrm{Sym}^2(V)$
+    below) hold for the model, not within the contract of~\cite{Beau2026q14}.
 
     We now apply this to the Schur residue.
     Let $\tau:\mathcal S_R\to\mathcal S_L$ be the unitary intertwiner realising the chirality exchange
@@ -543,7 +557,8 @@ of Projection Locking}
       $J_\Pi D_{g,A}J_\Pi^{-1}=\pm D_{g,A}$ and $J_\Pi\PiS J_\Pi^{-1}=\PiS$.
       (ii) $\mathcal H$ is a Hilbert space with an antiunitary $J$ and an orthonormal triple $e_0,e_+,e_-$ spanning
       $\Cgen$, with $Je_0=-e_0$ and $Je_\pm=e_\mp$, so that $J^2=+1$ on $\Cgen$; in the model
-      $\mathcal H=\mathrm{Sym}^2(V)$ and $J=J_\Pi^{(2)}$ of~\eqref{eq:jpisym}.
+      $\mathcal H=\mathrm{Sym}^2(V)$ and $J=J_\Pi^{(2)}$ of~\eqref{eq:jpisym}, a model on the soldered doublet that lies
+      outside the contract of~\cite{Beau2026q14}.
       (iii) A real-linear reading map $\Phi:\mathrm{End}(\mathcal S_\Pi)\to\mathrm{End}(\mathcal H)$ satisfies
       $\Phi(X^{*})=\Phi(X)^{*}$ and $\Phi(J_\Pi XJ_\Pi^{-1})=J\,\Phi(X)\,J^{-1}$.
       (iv) $\Phi$ is applied only to zero-order endomorphisms: for every locking operator $P$ considered, $\EPi[P]$ and
@@ -645,8 +660,10 @@ of Projection Locking}
       Proposition~\ref{prop:chiralblocks}, $\pi_{LL}=0$ implies $P_R\EPi P_R=0$).
       Under Hypothesis~\ref{hyp:chiral-splitting}, a non-zero residue on the left-admissible branch therefore requires $J_\Pi PJ_\Pi^{-1}\neq P$, or a
       $J_\Pi$ that does not preserve $\PiS$ or $D$ as in Hypothesis~\ref{hyp:generation}(i); it cannot be the
-      residue of a $J_\Pi$-compatible $P_{\mathrm{ref}}$, and Q14's anomaly computation, which uses
-      $\EPi=P_L\EPi P_L$, concerns a residue that this framework does not produce.
+      residue of a $J_\Pi$-compatible $P_{\mathrm{ref}}$.
+      The $\EPi$-dependent anomaly traces that Q14 mentions, for which it assumes $\EPi\preceq0$ on the left-admissible
+      branch so that $\EPi=P_L\EPi P_L$, concern a residue that this framework does not produce; Q14 does not analyse
+      those traces, its anomaly constraints being the gauge-curvature constraints only.
       The vanishing $u[P_{\mathrm{ref}}]=0$ of Lemma~\ref{lem:chiral-obstruction} concerns the fixed $\PiS$ of
       Hypothesis~\ref{hyp:generation}(i); it bounds neither the $J_\Pi$-odd part of Q14's endomorphism nor the split
       of a family whose embedding moves.
@@ -668,7 +685,8 @@ of Projection Locking}
     In particular, for $P_{\mathrm{ref}}$ the coefficient $u$ vanishes by Lemma~\ref{lem:chiral-obstruction}, and the
     operator/spectral identification of a non-zero $u$ is not established here.
     The projected square is Laplace-type, $D^2_{\Pi,g,A}=-(\nabla^{S,A})^2+E$, with
-    $E=\tfrac{R}{4}+\tfrac12\gamma^\mu\gamma^\nu F^a_{\mu\nu}T^a+\EPi$~\cite{Beau2026q14} (with $\EPi$ the endomorphism
+    $E=\tfrac{R}{4}+\tfrac12\gamma^\mu\gamma^\nu F^a_{\mu\nu}T^a+\EPi$~\cite{Beau2026q14} (under [H-Spin] and the
+    continuum hypotheses of Remark~\ref{rem:q14-symbol}, with $\EPi$ the endomorphism
     of Q14, that is the compression remainder under the identity of Remark~\ref{rem:q14-symbol}), and the
     $\gamma_5$-weighted Seeley--DeWitt coefficient $a_4=(4\pi)^{-2}\tr(\tfrac12E^2-\tfrac16 RE+\dots)$ in
     the convention of~\cite{Beau2026q14} consistent with the heat-kernel manual.
@@ -695,8 +713,11 @@ of Projection Locking}
     algebra~\cite{Beau2026q14}, existing under the chiral splitting of Hypothesis~\ref{hyp:chiral-splitting}.
     The supplied spinor carrier has the compact pseudoreal form $\mathfrak{su}(2)$, in which the
     fundamental is self-conjugate (O23 Theorem~3.1, conditional on that
-    carrier)~\cite{Beau2026a27}; the Lorentzian complexification is what removes the
-    equivalence and renders $\mathcal S_L$ and $\mathcal S_R$ inequivalent~\cite{Beau2026q14}.
+    carrier)~\cite{Beau2026a27}.
+    In~\cite{Beau2026q14} the inequivalence of the two Weyl representations is a property of $\mathrm{SL}(2,\mathbb C)$ as an
+    abstract group, and [H-Spin] is what makes this group the Lorentz spin group and renders $\mathcal S_L$ and
+    $\mathcal S_R$ inequivalent chiral fibres; in that sense the Lorentzian complexification removes the
+    equivalence, under [H-Spin].
 
     \begin{remark}[No finite chiral edge label]
       \label{rem:nogo}
@@ -744,8 +765,8 @@ of Projection Locking}
       The second relation is the assumption of equivariant construction.
       That the construction involves no choice is motivated by the absence of a finite $J_\Pi$-odd direction: a
       cascade edge $g\to gs$ is a Heisenberg translation, not a symplectic element, so it carries no canonical
-      metaplectic lift, and the chiral eigendirections are complex combinations created only by Lorentzian
-      complexification~\cite{Beau2026q14}; this is a structural motivation, not a proof.
+      metaplectic lift, and the chiral eigendirections are complex combinations that are chiral only under the
+      Lorentzian reading [H-Spin] of~\cite{Beau2026q14}; this is a structural motivation, not a proof.
       No source defines $\EPi[P_{\mathrm{fin}}]$ or $u_{\mathrm{fin}}$ on the finite data.
       If a finite reading of the Schur expression with a reading map as in Hypothesis~\ref{hyp:generation} is supplied,
       Lemma~\ref{lem:chiral-obstruction} gives $u_{\mathrm{fin}}=0$.
@@ -1014,9 +1035,10 @@ of Projection Locking}
       axioms
       A1--A4, a
       non-zero $u$ requires a breaking of $J_\Pi$-equivariance by A4 (Proposition~\ref{prop:strat}).
-      \item The symmetric-square action of the Born--Infeld involution is fixed: $J_\Pi^2=-1$ on the
-      fundamental doublet, $(J_\Pi^{(2)})^2=+1$ on the generation triplet, and it anticommutes with
-      $J_3$~\eqref{eq:jpij3}.
+      \item The symmetric-square action of the Born--Infeld involution is fixed in the model of
+      Section~\ref{sec:spinorial-locking}, which lies outside the contract of~\cite{Beau2026q14}: $J_\Pi^2=-1$ on the
+      soldered doublet, $(J_\Pi^{(2)})^2=+1$ on its symmetric square, and it anticommutes with
+      $J_3$~\eqref{eq:jpij3}; the abstract data of Hypothesis~\ref{hyp:generation}(ii) carry the same relations.
       Hence $u\neq0$ requires a failure of $J_\Pi$-equivariance at projection locking
       (Lemma~\ref{lem:chiral-obstruction}); the magnitude of $u$ depends on the $\Deff^{\pm}$-transported,
       generation-projected component of the antiunitary defect $\Delta_\chi(P)$~\eqref{eq:defect}.

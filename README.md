@@ -4,7 +4,15 @@ J. Beau, Independent Researcher, France
 
 ## Status
 
-Working paper, v3.0. DOI: [10.5281/zenodo.20601040](https://doi.org/10.5281/zenodo.20601040)
+Working paper, v3.1. DOI: [10.5281/zenodo.20601040](https://doi.org/10.5281/zenodo.20601040)
+
+Version 3.1 aligns the statements imported from Q14 with its current contract. The doublet $V$ of the spinorial-locking
+model is identified, from the note's own definitions, as the doublet soldered by [H-Spin]; the generation model
+$\mathrm{Sym}^2(V)$ built on it is therefore stated to lie outside Q14's contract, which requires a distinct generation
+carrier. No substitute carrier is chosen: the results use only the abstract generation data of [H-Gen](ii), and the
+statements citing the model hold for the model. Attributions to Q14 are corrected (anomaly traces, the inequivalence of
+the chiral fibres under [H-Spin], the relation of $\pi_{LL}=0$ to Q14's left-admissible branch), and the continuum
+hypotheses inherited by the connection are named.
 
 ## Abstract
 
