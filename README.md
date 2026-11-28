@@ -11,7 +11,9 @@ model is identified, from the note's own definitions, as the doublet soldered by
 $\mathrm{Sym}^2(V)$ built on it is therefore stated to lie outside Q14's contract, which requires a distinct generation
 carrier. No substitute carrier is chosen: the results use only the abstract generation data of [H-Gen](ii), and the
 statements citing the model hold for the model. Attributions to Q14 are corrected (anomaly traces, the inequivalence of
-the chiral fibres under [H-Spin], the relation of $\pi_{LL}=0$ to Q14's left-admissible branch), and the continuum
+the chiral fibres under [H-Spin], the relation of $\pi_{LL}=0$ to Q14's left-admissible branch, stated when the compression remainder is Q14's
+endomorphism; the metaplectic step of Q14's cascade bridge, which acts there on the distinct generation carrier, is
+computed on an abstract weight doublet), and the continuum
 hypotheses inherited by the connection are named.
 
 ## Abstract
