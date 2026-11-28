@@ -66,7 +66,7 @@ of Projection Locking}
     Under the generation-reading hypothesis [H-Gen] (with $J_\Pi$-compatible $D$ and $\PiS$), \texorpdfstring{$u=0$}{u = 0}
     for this operator; the reading of $\EPi^2$ on the triplet goes through a reading map $\Phi$, and a multiplicative
     reading of $\tfrac12\pm u$ as eigenvalues is the separate hypothesis [H-Mult], which, with a non-singular even sector, gives $u\equiv0$ or admits no $\Phi$ in
-    the chiral rank-two left-admissible frame (limits stated in Hypothesis~\ref{hyp:mult}).
+    the chiral rank-two left-admissible frame (limits stated with [H-Mult]).
     For a general locking operator \texorpdfstring{$0\preceq P\preceq1$}{0 ≤ P ≤ 1} only the Schur expression
     \texorpdfstring{$E_\Pi[P]=-\PiS D(1-P)D\PiS^{*}=-N^{\dagger}N$}{EΠ[P] = −Π_S D (1−P) D Π_S* = −N†N} and its
       sign are
@@ -402,7 +402,7 @@ of Projection Locking}
       \label{cor:block-diagonal}
       Assume Hypothesis~\ref{hyp:chiral-splitting}, and a locking operator $P$.
       On the branch $\pi_{LL}=0$, which lies in the left-admissible branch $P_R\EPi P_R=0$ of~\cite{Beau2026q14}
-      (Proposition~\ref{prop:chiralblocks}), the projective residue $\EPi$ is chiral block-diagonal,
+      when $\EPi$ is the endomorphism of Q14 (Proposition~\ref{prop:chiralblocks}), the projective residue $\EPi$ is chiral block-diagonal,
       $E_{LR}=E_{RL}=0$, so $[\EPi,\gamma_5]=0$.
     \end{corollary}
 
@@ -473,7 +473,8 @@ of Projection Locking}
     \end{proof}
 
     The branch $\pi_{LL}=0$ is the branch on which no purely left-handed direction is eliminated.
-    It lies in the left-admissible branch $P_R\EPi P_R=0$ of~\cite{Beau2026q14}, an input branch there, and coincides
+    When $\EPi$ is the endomorphism of Q14 (Remark~\ref{rem:q14-symbol}), it lies in the left-admissible branch
+    $P_R\EPi P_R=0$ of~\cite{Beau2026q14}, an input branch there, and coincides
     with it under Hypothesis~\ref{hyp:faithful} (Proposition~\ref{prop:chiralblocks}); the equivalence is a result of
     this note, not of~\cite{Beau2026q14}.
     For a $J_\Pi$-commuting $P$ (with $J_\Pi P_L=P_RJ_\Pi$ on $\mathcal S_\Pi$) it forces $\EPi[P]=0$
@@ -495,8 +496,8 @@ of Projection Locking}
 
     Let $V=\mathrm{span}(v_+,v_-)$ denote the fundamental spinorial doublet, with Cartan generator
     $Hv_\pm=\pm v_\pm$.
-    This is the doublet soldered by [H-Spin], on which the lift below acts as on $\mathcal S_\Pi$
-    (Hypothesis~\ref{hyp:generation}(i)); it is not an abstract model doublet.
+    This is the doublet soldered by [H-Spin]: the lift below is the one of~\cite{Beau2026q14} (its Theorem~3.7),
+    whose internal part acts on the soldered doublet, and it is not an abstract model doublet.
     Under [H-Spin] and the supplied Born--Infeld datum, the spinorial Born--Infeld lift of~\cite{Beau2026q14} is the
     antiunitary structure
     \begin{equation}
@@ -717,7 +718,7 @@ of Projection Locking}
     In~\cite{Beau2026q14} the inequivalence of the two Weyl representations is a property of $\mathrm{SL}(2,\mathbb C)$ as an
     abstract group, and [H-Spin] is what makes this group the Lorentz spin group and renders $\mathcal S_L$ and
     $\mathcal S_R$ inequivalent chiral fibres; in that sense the Lorentzian complexification removes the
-    equivalence, under [H-Spin].
+    equivalence, and [H-Spin] makes it a chiral statement.
 
     \begin{remark}[No finite chiral edge label]
       \label{rem:nogo}
@@ -908,7 +909,9 @@ of Projection Locking}
 
     \begin{lemma}[Exact metaplectic opening of the Schur defect]
       \label{lem:exact-schur-opening}
-      Let $V\simeq\mathbb C^2$ carry the standard $\mathfrak{sl}_2$-triple
+      Let $V\simeq\mathbb C^2$ be an abstract weight doublet, not necessarily the soldered doublet of
+      Section~\ref{sec:spinorial-locking} (in~\cite{Beau2026q14} this step acts on the distinct generation carrier
+      $V_{\mathrm{gen}}$), and let it carry the standard $\mathfrak{sl}_2$-triple
       \[
         E=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad
         F=\begin{pmatrix}0&0\\1&0\end{pmatrix},\qquad
