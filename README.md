@@ -4,7 +4,7 @@ J. Beau, Independent Researcher, France
 
 ## Status
 
-Working paper, v3.1. DOI: [10.5281/zenodo.20601040](https://doi.org/10.5281/zenodo.20601040)
+Working paper, v3.2. DOI: [10.5281/zenodo.20601040](https://doi.org/10.5281/zenodo.20601040)
 
 Version 3.1 aligns the statements imported from Q14 with its current contract. The doublet $V$ of the spinorial-locking
 model is identified, from the note's own definitions, as the doublet soldered by [H-Spin]; the generation model
